@@ -8,11 +8,13 @@ Ders çalışmak için Claude skill'leri. Her skill `skills/` altında kendi kla
 
 ## Kurulum
 
-**Claude Code:** skill klasörünü `~/.claude/skills/` altına kopyala:
+En kolay yol: bu reponun adresini kopyala, kullandığın AI sohbetine yapıştır ve "bunu yükle" de.
 
-```bash
-git clone https://github.com/IEmreErtekin/ders-modu.git
-cp -r ders-modu/skills/pdf-ders-calisma ~/.claude/skills/
+```
+https://github.com/IEmreErtekin/ders-modu
 ```
 
-**Claude.ai / masaüstü uygulaması:** skill klasörünü zip'leyip Settings → Capabilities → Skills bölümünden yükle.
+Bu, dosya indirip kurabilen asistanlarda (ör. Claude Code, Claude masaüstü uygulaması) çalışır. Asistanın bunu yapamıyorsa elle kur:
+
+- **Claude Code:** `skills/pdf-ders-calisma` klasörünü `~/.claude/skills/` altına kopyala.
+- **Claude.ai:** `skills/pdf-ders-calisma` klasörünü zip'leyip Settings → Capabilities → Skills bölümünden yükle.
