@@ -18,14 +18,14 @@ Hangi yapay zekâyı kullanıyorsan onun bölümüne bak.
 
 ### ChatGPT
 
-1. [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) dosyasını aç, sağ üstteki kopyala düğmesiyle metni kopyala ve en üstteki `---` çizgileri arasındaki kısmı sil.
+1. [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) dosyasını aç, sağ üstteki kopyala düğmesiyle metni kopyala.
 2. ChatGPT'de sol menüden **New project** ile yeni bir proje aç (ör. "Ders Modu").
 3. Projenin ayarlarında **Instructions** kutusuna metni yapıştır ve kaydet.
 4. Ders çalışacağın zaman bu projenin içinde yeni sohbet aç ve PDF'ini yükle.
 
 ### Gemini
 
-1. Aynı şekilde [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) metnini kopyala ve en üstteki `---` arasındaki kısmı sil.
+1. Aynı şekilde [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) metnini kopyala.
 2. Gemini'de sol menüden **Gem yöneticisi → Yeni Gem**'e tıkla ve adını yaz (ör. "Ders Modu").
 3. Metni **Talimatlar** kutusuna yapıştır ve kaydet.
 4. Ders çalışacağın zaman bu Gem'i açıp PDF'ini yükle.
