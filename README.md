@@ -25,7 +25,7 @@ Hangi yapay zekâyı kullanıyorsan onun bölümüne bak.
 
 ### Gemini
 
-1. Aynı şekilde [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) metnini kopyala.
+1. [SKILL.md](https://github.com/IEmreErtekin/ders-modu/blob/main/skills/pdf-ders-calisma/SKILL.md) dosyasını aç, sağ üstteki kopyala düğmesiyle metni kopyala.
 2. Gemini'de sol menüden **Gem yöneticisi → Yeni Gem**'e tıkla ve adını yaz (ör. "Ders Modu").
 3. Metni **Talimatlar** kutusuna yapıştır ve kaydet.
 4. Ders çalışacağın zaman bu Gem'i açıp PDF'ini yükle.
