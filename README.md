@@ -4,7 +4,7 @@ Ders çalışmak için Claude skill'leri. Her skill `skills/` altında kendi kla
 
 | Skill | Ne yapar |
 |---|---|
-| [pdf-ders-calisma](skills/pdf-ders-calisma/SKILL.md) | Ders PDF'lerini sınav için parça parça, "devam" dedikçe ilerleyerek çalıştırır. "Ders Çalışma Moduna geç" ile açılır. |
+| [pdf-ders-calisma](skills/pdf-ders-calisma/SKILL.md) | Ders çalışmak için PDF'lerin var ama nasıl çalışacağını bilmiyorsan bu skill'i dene. Slaytları bölümlere ayırır ve seni adım adım çalıştırır. "Ders Çalışma Moduna geç" yazarak başlatabilirsin. |
 
 ## Kurulum
 
